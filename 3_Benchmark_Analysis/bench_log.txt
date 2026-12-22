@@ -1,0 +1,141 @@
+E1 seq none 100 ok 28.0
+E1 seq iter 100 ok 179.0
+E1 seq rec 100 ok 197.0
+E1 seq kiter 100 ok 274.0
+E1 seq krec 100 ok 198.0
+E1 seq none 1000 ok 28.0
+E1 seq iter 1000 ok 1502.0
+E1 seq rec 1000 ok 1866.0
+E1 seq kiter 1000 ok 2245.0
+E1 seq krec 1000 ok 2196.0
+E1 seq none 10000 ok 36.0
+E1 seq iter 10000 ok 15254.0
+E1 seq rec 10000 ok 23387.0
+E1 seq kiter 10000 ok 25398.0
+E1 seq krec 10000 ok 25570.0
+E1 seq none 100000 ok 51.0
+E1 seq iter 100000 ok 158425.0
+E1 seq rec 100000 ok 237001.0
+E1 seq kiter 100000 ok 260173.0
+E1 seq krec 100000 ok 340759.0
+E1 seq none 200000 ok 59.0
+E1 seq iter 200000 ok 485730.0
+E1 seq rec 200000 ok 550386.0
+E1 seq kiter 200000 ok 556755.0
+E1 seq krec 200000 ok 684291.0
+E1 seq none 500000 ok 48.0
+E1 seq iter 500000 ok 1363163.0
+E1 seq rec 500000 ok 1438246.0
+E1 seq kiter 500000 ok 1339724.0
+E1 seq krec 500000 ok 4002909.0
+E1 seq none 1000000 ok 111.0
+E1 seq iter 1000000 ok 2665345.0
+E1 seq rec 1000000 crash 
+E1 seq kiter 1000000 ok 2262971.0
+E1 seq krec 1000000 ok 6519486.0
+E1 seq none 2000000 ok 48.0
+E1 seq iter 2000000 ok 4836977.0
+E1 seq rec 2000000 crash 
+E1 seq kiter 2000000 ok 5687699.0
+E1 seq krec 2000000 crash 
+E1 seq none 5000000 ok 157.0
+E1 seq iter 5000000 ok 25890156.0
+E1 seq rec 5000000 crash 
+E1 seq kiter 5000000 ok 20016311.0
+E1 seq krec 5000000 crash 
+E1 seq none 10000000 ok 156.0
+E1 seq iter 10000000 ok 61544919.0
+E1 seq rec 10000000 crash 
+E1 seq kiter 10000000 ok 41319777.0
+E1 seq krec 10000000 crash 
+E1 rand none 100 ok 29.0
+E1 rand iter 100 ok 185.0
+E1 rand rec 100 ok 203.0
+E1 rand kiter 100 ok 283.0
+E1 rand krec 100 ok 204.0
+E1 rand none 1000 ok 29.0
+E1 rand iter 1000 ok 1548.0
+E1 rand rec 1000 ok 1939.0
+E1 rand kiter 1000 ok 2314.0
+E1 rand krec 1000 ok 2284.0
+E1 rand none 10000 ok 37.0
+E1 rand iter 10000 ok 40353.0
+E1 rand rec 10000 ok 51573.0
+E1 rand kiter 10000 ok 47495.0
+E1 rand krec 10000 ok 50730.0
+E1 rand none 100000 ok 52.0
+E1 rand iter 100000 ok 841738.0
+E1 rand rec 100000 ok 1452764.0
+E1 rand kiter 100000 ok 1092194.0
+E1 rand krec 100000 ok 1333367.0
+E1 rand none 200000 ok 113.0
+E1 rand iter 200000 ok 7730965.0
+E1 rand rec 200000 ok 8983720.0
+E1 rand kiter 200000 ok 7895828.0
+E1 rand krec 200000 ok 8342974.0
+E1 rand none 500000 ok 56.0
+E1 rand iter 500000 ok 26916088.0
+E1 rand rec 500000 ok 30579592.0
+E1 rand kiter 500000 ok 27076126.0
+E1 rand krec 500000 ok 30194072.0
+E1 rand none 1000000 ok 55.0
+E1 rand iter 1000000 ok 63178214.0
+E1 rand rec 1000000 crash 
+E1 rand kiter 1000000 ok 62574902.0
+E1 rand krec 1000000 ok 70125149.0
+E1 rand none 2000000 ok 143.0
+E1 rand iter 2000000 ok 161822937.0
+E1 rand rec 2000000 crash 
+E1 rand kiter 2000000 ok 148159050.0
+E1 rand krec 2000000 crash 
+E1 rand none 5000000 ok 120.0
+E1 rand iter 5000000 ok 650004841.0
+E1 rand rec 5000000 crash 
+E1 rand kiter 5000000 ok 706163264.0
+E1 rand krec 5000000 crash 
+E1 rand none 10000000 ok 175.0
+E1 rand iter 10000000 ok 1715853051.0
+E1 rand rec 10000000 crash 
+E1 rand kiter 10000000 ok 1715773626.0
+E1 rand krec 10000000 crash 
+E2 rec 1000 0 1000 12891
+E2 rec 10000 0 10000 128091
+E2 rec 100000 0 100000 1280091
+E2 rec 200000 0 200000 2560091
+E2 krec 1000 2 501 8091
+E2 krec 10000 2 5001 80091
+E2 krec 100000 2 50001 800091
+E2 krec 200000 2 100001 1600091
+E2 krec 1000 10 101 1691
+E2 krec 10000 10 1001 16091
+E2 krec 100000 10 10001 160091
+E2 krec 200000 10 20001 320091
+E3 kiter 2 242900.0
+E3 krec 2 338101.0
+E3 kiter 3 252666.0
+E3 krec 3 327120.0
+E3 kiter 4 206116.0
+E3 krec 4 302433.0
+E3 kiter 8 174945.0
+E3 krec 8 293299.0
+E3 kiter 16 166207.0
+E3 krec 16 242165.0
+E3 kiter 64 174893.0
+E3 krec 64 274373.0
+E3 kiter 256 273856.0
+E3 krec 256 302296.0
+E3 kiter 1024 313199.0
+E3 krec 1024 323147.0
+E3 kiter 4096 332822.0
+E3 krec 4096 346117.0
+E3 kiter 16384 357682.0
+E3 krec 16384 374516.0
+E3 kiter 65536 274164.0
+E3 krec 65536 217206.0
+E3 kiter 100000 334944.0
+E3 krec 100000 321591.0
+E4 rec -O2 871984
+E4 krec -O2 1043838
+E4 rec -O0 173829
+E4 krec -O0 208980
+benchmark complete

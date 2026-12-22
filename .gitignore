@@ -1,0 +1,20 @@
+# OS and IDE files
+.DS_Store
+.vscode/
+
+# Compiled C++ binaries and debug artifacts
+*.o
+*.out
+*.dSYM/
+2_Source_Code_and_Tests/tests
+2_Source_Code_and_Tests/tests_asan
+2_Source_Code_and_Tests/trace
+2_Source_Code_and_Tests/bench
+2_Source_Code_and_Tests/bench_O0
+2_Source_Code_and_Tests/stackprobe
+2_Source_Code_and_Tests/src/trace
+2_Source_Code_and_Tests/src/trace.jsonl
+
+# Personal viva preparation study guides (kept local)
+DSA_Viva_Preparation/
+General_CSE_Viva_Preparation/

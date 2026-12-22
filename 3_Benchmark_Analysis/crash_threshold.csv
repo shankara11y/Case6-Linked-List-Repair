@@ -1,0 +1,5 @@
+algo,k,build,stack_limit_kb,max_n_without_crash,approx_depth
+rec,0,-O2,8192,871984,871984
+krec,2,-O2,8192,1043838,521919
+rec,0,-O0,8192,173829,173829
+krec,2,-O0,8192,208980,104490

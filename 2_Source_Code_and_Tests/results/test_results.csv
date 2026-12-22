@@ -1,0 +1,43 @@
+case,type,variant,description,k,input,expected,actual,verdict
+F1,full,iterative,"empty list",-,"[]","[]","[]",PASS
+F1,full,recursive,"empty list",-,"[]","[]","[]",PASS
+F2,full,iterative,"single node",-,"[7]","[7]","[7]",PASS
+F2,full,recursive,"single node",-,"[7]","[7]","[7]",PASS
+F3,full,iterative,"two nodes",-,"[1 2]","[2 1]","[2 1]",PASS
+F3,full,recursive,"two nodes",-,"[1 2]","[2 1]","[2 1]",PASS
+F4,full,iterative,"even length (n=6)",-,"[1 2 3 4 5 6]","[6 5 4 3 2 1]","[6 5 4 3 2 1]",PASS
+F4,full,recursive,"even length (n=6)",-,"[1 2 3 4 5 6]","[6 5 4 3 2 1]","[6 5 4 3 2 1]",PASS
+F5,full,iterative,"odd length (n=7)",-,"[1 2 3 4 5 6 7]","[7 6 5 4 3 2 1]","[7 6 5 4 3 2 1]",PASS
+F5,full,recursive,"odd length (n=7)",-,"[1 2 3 4 5 6 7]","[7 6 5 4 3 2 1]","[7 6 5 4 3 2 1]",PASS
+F6,full,iterative,"duplicate IDs (ties)",-,"[5 5 1 1 3]","[3 1 1 5 5]","[3 1 1 5 5]",PASS
+F6,full,recursive,"duplicate IDs (ties)",-,"[5 5 1 1 3]","[3 1 1 5 5]","[3 1 1 5 5]",PASS
+K1,kgroup,iterative,"empty list, k=3",3,"[]","[]","[]",PASS
+K1,kgroup,recursive,"empty list, k=3",3,"[]","[]","[]",PASS
+K2,kgroup,iterative,"single node, k=2 (k>n)",2,"[9]","[9]","[9]",PASS
+K2,kgroup,recursive,"single node, k=2 (k>n)",2,"[9]","[9]","[9]",PASS
+K3,kgroup,iterative,"k=1 (no change)",1,"[1 2 3 4]","[1 2 3 4]","[1 2 3 4]",PASS
+K3,kgroup,recursive,"k=1 (no change)",1,"[1 2 3 4]","[1 2 3 4]","[1 2 3 4]",PASS
+K4,kgroup,iterative,"even n=6, k=2 (exact)",2,"[1 2 3 4 5 6]","[2 1 4 3 6 5]","[2 1 4 3 6 5]",PASS
+K4,kgroup,recursive,"even n=6, k=2 (exact)",2,"[1 2 3 4 5 6]","[2 1 4 3 6 5]","[2 1 4 3 6 5]",PASS
+K5,kgroup,iterative,"odd n=5, k=2 (tail 1)",2,"[1 2 3 4 5]","[2 1 4 3 5]","[2 1 4 3 5]",PASS
+K5,kgroup,recursive,"odd n=5, k=2 (tail 1)",2,"[1 2 3 4 5]","[2 1 4 3 5]","[2 1 4 3 5]",PASS
+K6,kgroup,iterative,"n=7, k=3 (tail 1 < k)",3,"[1 2 3 4 5 6 7]","[3 2 1 6 5 4 7]","[3 2 1 6 5 4 7]",PASS
+K6,kgroup,recursive,"n=7, k=3 (tail 1 < k)",3,"[1 2 3 4 5 6 7]","[3 2 1 6 5 4 7]","[3 2 1 6 5 4 7]",PASS
+K7,kgroup,iterative,"n=6, k=3 (exact multiple)",3,"[1 2 3 4 5 6]","[3 2 1 6 5 4]","[3 2 1 6 5 4]",PASS
+K7,kgroup,recursive,"n=6, k=3 (exact multiple)",3,"[1 2 3 4 5 6]","[3 2 1 6 5 4]","[3 2 1 6 5 4]",PASS
+K8,kgroup,iterative,"k > n (k=10, n=4)",10,"[1 2 3 4]","[1 2 3 4]","[1 2 3 4]",PASS
+K8,kgroup,recursive,"k > n (k=10, n=4)",10,"[1 2 3 4]","[1 2 3 4]","[1 2 3 4]",PASS
+K9,kgroup,iterative,"k = n (k=5, n=5)",5,"[1 2 3 4 5]","[5 4 3 2 1]","[5 4 3 2 1]",PASS
+K9,kgroup,recursive,"k = n (k=5, n=5)",5,"[1 2 3 4 5]","[5 4 3 2 1]","[5 4 3 2 1]",PASS
+K10,kgroup,iterative,"n=8, k=3 (tail 2 < k)",3,"[1 2 3 4 5 6 7 8]","[3 2 1 6 5 4 7 8]","[3 2 1 6 5 4 7 8]",PASS
+K10,kgroup,recursive,"n=8, k=3 (tail 2 < k)",3,"[1 2 3 4 5 6 7 8]","[3 2 1 6 5 4 7 8]","[3 2 1 6 5 4 7 8]",PASS
+K11,kgroup,iterative,"duplicate IDs, k=3",3,"[1 1 2 3 3]","[2 1 1 3 3]","[2 1 1 3 3]",PASS
+K11,kgroup,recursive,"duplicate IDs, k=3",3,"[1 1 2 3 3]","[2 1 1 3 3]","[2 1 1 3 3]",PASS
+K12,kgroup,iterative,"invalid k = 0",0,"[1 2 3]","invalid_argument","invalid_argument thrown",PASS
+K12,kgroup,recursive,"invalid k = 0",0,"[1 2 3]","invalid_argument","invalid_argument thrown",PASS
+K13,kgroup,iterative,"invalid k = -3",-3,"[1 2 3]","invalid_argument","invalid_argument thrown",PASS
+K13,kgroup,recursive,"invalid k = -3",-3,"[1 2 3]","invalid_argument","invalid_argument thrown",PASS
+K14,kgroup,iterative,"invalid k = 0, empty list",0,"[]","invalid_argument","invalid_argument thrown",PASS
+K14,kgroup,recursive,"invalid k = 0, empty list",0,"[]","invalid_argument","invalid_argument thrown",PASS
+RND,random,all,"5000 random lists vs vector oracle (n<=60, k<=70, duplicates)",-,-,-,-,PASS
+BIG,large,all,"n=20000, k=n: four variants agree",20000,-,-,-,PASS
