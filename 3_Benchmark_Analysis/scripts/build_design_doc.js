@@ -6,7 +6,7 @@ const { Paragraph, TextRun } = D;
 const children = [
   new Paragraph({ style: "Title", children: [new TextRun("Algorithm Design Document")] }),
   P("**Case Study 6: Linked List Repair Workshop** | Topic: Singly Linked Lists & Pointer Manipulation | Language: C++17", { after: 40 }),
-  P("Student: [your name]   Roll no.: [your roll no.]   Course: Data Structures and Algorithms   Date: 4 December 2026", { run: { color: "555555", size: 20 }, after: 160 }),
+  P("Student: Shankar Mupanna   Roll no.: 150096725101   Course: Data Structures and Algorithms II   Date: 4 December 2026", { run: { color: "555555", size: 20 }, after: 160 }),
 
   H1("1. Problem definition"),
   P("A maintenance tool receives a singly linked list of component IDs. It must **reverse the whole list** or **reverse it in segments of k nodes** (to repair pointer order) **without using an auxiliary array**. Every node holds one `int id` and one `next` pointer; only forward traversal is possible."),

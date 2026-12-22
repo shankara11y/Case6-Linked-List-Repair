@@ -23,7 +23,7 @@ const bench = fs.readFileSync("/home/claude/case6/results/results_table.md", "ut
 const children = [
   new Paragraph({ style: "Title", children: [new TextRun("Linked List Repair Workshop")] }),
   P("**Case Study 6: reversing singly linked lists, iterative vs recursive, whole list vs groups of k nodes (C++17)**", { after: 30 }),
-  P("Student: [your name]   Roll no.: [your roll no.]   Course: Data Structures and Algorithms   Date: 4 December 2026", { run: { color: "555555", size: 20 }, after: 120 }),
+  P("Student: Shankar Mupanna   Roll no.: 150096725101   Course: Data Structures and Algorithms II   Date: 4 December 2026", { run: { color: "555555", size: 20 }, after: 120 }),
   P("**Summary.** Four in-place algorithms were implemented and compared: iterative and recursive full reversal, and iterative and recursive k-group reversal. All four are O(n) in time and were verified against a reference on 20 hand-checked cases and 20,000 random comparisons. They differ in memory: the iterative versions use O(1) extra space, while the recursive versions use a call stack of n frames (full) or n/k frames (k-group). Measured on a real machine, the recursive full reversal **crashed with a stack overflow at about 8.7 x 10^5 nodes**, the iterative version handled 10^7 nodes, and recursion was slower at most sizes where it ran (up to 2.3x for the k-group form). The recommendation is the **iterative** version of both operations.", { after: 80 }),
 
   H1("1. Scenario, assumptions and error handling"),

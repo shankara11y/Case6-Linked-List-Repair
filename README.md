@@ -18,4 +18,3 @@ make trace_run      # pointer states -> results/trace.jsonl
 make benchmark      # about 3 minutes; writes results/*.csv
 make figures        # graphs, diagrams, results_table.md
 ```
-Placeholders to fill in: student name and roll number on the two Word documents.
